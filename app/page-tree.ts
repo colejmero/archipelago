@@ -60,5 +60,7 @@ export function pageTree(): Entry[] {
     { id: "switch", plugin: "plugins/switch/view.ts" },
     // The view Scripts: what an agent ran with the code tool. Off with the server's half; its card's switch turns both on (plugins/code).
     { id: "code", plugin: "plugins/code/view.ts", disabled: true },
+    // Spend, who paid, tax timing and checks. Read only (plugins/books-query).
+    { id: "books-query", plugin: "plugins/books-query/view.ts" },
   ];
 }
